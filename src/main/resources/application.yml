@@ -1,0 +1,24 @@
+spring:
+  application:
+    name: smarkee
+
+  aws:
+    iot:
+      endpoint: YOUR-ENDPOINT.iot.ap-south-1.amazonaws.com
+      clientId: middleware-service
+      topic: smarkee/device/request
+      certificate: C:/certs/device.pem.crt
+      privateKey: C:/certs/private.pem.key
+      rootCA: C:/certs/AmazonRootCA1.pem
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/smarky_db
+    username: postgres
+    password: root
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+
+server:
+  port: 8082
